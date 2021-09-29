@@ -12,7 +12,7 @@ Github repository named 'pyverse', but but due to the occupied name, the library
 - [core]:
   - [@attribute](https://github.com/Vladislav-Martian/pyverse/wiki/pyvorse.core.attribute,-pyvorse.core.w) - converts any function with (arg: str) to attribute processor
   - w. - attribute processor to faster writing short words, dont use it in speed is important. For obvious reasons, such a word notation is guaranteed to conform to python's naming conventions. w.var_name = "var_name"
-  - class: basis - extended base class
+  - class: [basis](https://github.com/Vladislav-Martian/pyverse/wiki/pyvorse.core.basis) - extended base class
   - @throws(*exceptions_cls) - marks function with classes, that can be thrown
   - isthrows(exception_cls) - test function to be marked with `@throws()`
   - trycall(func, *args, **kwargs) -> tuple[result, exception] - catches exceptions in function call
