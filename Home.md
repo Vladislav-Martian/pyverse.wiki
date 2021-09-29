@@ -13,10 +13,10 @@ Github repository named 'pyverse', but but due to the occupied name, the library
   - [@attribute](https://github.com/Vladislav-Martian/pyverse/wiki/pyvorse.core.attribute,-pyvorse.core.w) - converts any function with (arg: str) to attribute processor
   - w. - attribute processor to faster writing short words, dont use it in speed is important. For obvious reasons, such a word notation is guaranteed to conform to python's naming conventions. w.var_name = "var_name"
   - class: [basis](https://github.com/Vladislav-Martian/pyverse/wiki/pyvorse.core.basis) - extended base class
-  - @throws(*exceptions_cls) - marks function with classes, that can be thrown
+  - [@throws](https://github.com/Vladislav-Martian/pyverse/wiki/pyvorse.core.throws-and-and-all-connected)(*exceptions_cls) - marks function with classes, that can be thrown
   - isthrows(exception_cls) - test function to be marked with `@throws()`
   - trycall(func, *args, **kwargs) -> tuple[result, exception] - catches exceptions in function call
-  - @safe - converts function to its copy, but automatically called inside `trycall()`, and returns tuple[result, exception]
+  - [@safe](https://github.com/Vladislav-Martian/pyverse/wiki/pyvorse.core.throws-and-and-all-connected) - converts function to its copy, but automatically called inside `trycall()`, and returns tuple[result, exception]
   - Operators - enum for @calloperators
   - @calloperators(op: Operators = Operators.All) - converts function to object, that calls with secon operand and returns result of it function on using operator, selected in argument. Operand still can be called as function.
   - reprint() - operand-variation of print function, can be called like `reprint - w.text_to_show`. If prints only one value, value will be returned as result.
