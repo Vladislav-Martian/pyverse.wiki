@@ -20,7 +20,7 @@ Github repository named 'pyverse', but but due to the occupied name, the library
   - [Operators](https://github.com/Vladislav-Martian/pyverse/wiki/pyvorse.core--Operators,-calloperators,-reprint) - enum for @calloperators
   - @calloperators(op: Operators = Operators.All) - converts function to object, that calls with secon operand and returns result of it function on using operator, selected in argument. Operand still can be called as function.
   - [reprint](https://github.com/Vladislav-Martian/pyverse/wiki/pyvorse.core--Operators,-calloperators,-reprint)() - operand-variation of print function, can be called like `reprint - w.text_to_show`. If prints only one value, value will be returned as result.
-  - @functor - allows function to be called with self object as first argument. to work with its fields as example.
+  - @[functor](https://github.com/Vladislav-Martian/pyverse/wiki/pyvorse.core--functor) - allows function to be called with self object as first argument. to work with its fields as example.
   - class: unibox - class, that locks value inside field `.inbox`, and contains dict for metadata, and can be stopped with `.stop()`, and be test for it by `.stopped`, or `.isStopped()`
   - copyAllProps(dest, source) - function copies all attributes from source to dest, but ignores attributes with name starting with duble underscore '__'
 - [data]:
